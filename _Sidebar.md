@@ -6,6 +6,8 @@
     * [Command line modifiers](./Usage%3A-Command-line-modifiers)
     * [Default mode (enquire)](./Usage%3A-Default-mode-(enquire))
     * [Tutorial mode](./Usage%3A-Tutorial-mode)
+       * Tutorial 1
+       * Tutorial 2
   * [Examples](./Examples)
 
 
